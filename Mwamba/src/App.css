@@ -511,6 +511,7 @@ li{
   gap: 12px;
   padding: 12px;
   width: 18rem;
+  min-height: 16rem;
   box-shadow:  0 0 5px #999;
   background: #fff;
   border-left: 6px solid goldenrod;
@@ -551,7 +552,7 @@ li{
   width: 90%;
   display: flex;
   flex-direction: column;
-  gap: 52px;
+  gap: 42px;
   align-items: center;
 }
 
@@ -568,7 +569,7 @@ li{
 .why-content-wrapper{
   display: flex;
   flex-wrap: wrap;
-  gap: 22px;
+  gap: 18px;
   align-items: center;
   width: 100%;
 }
@@ -578,7 +579,7 @@ li{
   padding: 10px;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 17px;
   width: 22rem;
   height: 20rem;
 }
