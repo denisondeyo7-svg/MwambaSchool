@@ -2,9 +2,12 @@
 
 function Contact() {
     return (
-        <div className="contact">
+        <div className="contact"id='Contact'>
+            <br /><br /><br /><br />
+
             <h1>Contact <span className="dams">Us</span> </h1>
-<br /><br />
+            <br /><br />
+            
             <div className="contact-card">
                 <div className="contact-card1">
                     <h2>Contact details</h2>

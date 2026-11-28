@@ -3,7 +3,7 @@ import heros2 from '../assets/administration.webp'
 import Announcements from '../components/Announcements';
 import AboutComponent from '../components/AboutComponent';
 import Advice from '../components/Advice';
-
+import Why from '../components/Why';
 function Indexpage() {
     return (
         <div className="main"id='Home'>
@@ -36,8 +36,8 @@ function Indexpage() {
                 <Advice/><br />
                 <Announcements/>
              
-                <AboutComponent/><br />
-                
+                <AboutComponent/><br /><br />
+                <Why/>
             </div>
             
         </div>

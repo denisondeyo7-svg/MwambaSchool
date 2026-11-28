@@ -14,11 +14,12 @@ header{
   position: fixed;
   top: 0;
   width: 100%;
-  background: #333;
+  background: #555;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 10px;
+  border-bottom: 1px solid #fff;
   z-index: 1000;
 
 }
@@ -90,6 +91,49 @@ nav a:hover{
 .menubtn i{
   color: #fff;
   font-size: 22px;
+}
+
+.menu{
+  display: none;
+  position: fixed;
+  width: 100%;
+  top: 6.3rem;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.menu a{
+  padding: 14px 20px;
+  color: #333;
+  font-weight: 550;
+}
+
+.menu a:hover{
+  background: #555;
+  color: #fff;
+}
+
+#portal{
+  padding: 10px;
+  width: 90%;
+  display: flex;
+  align-self: center;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  position: relative;
+  top: 1rem;
+  transition: .3s ease;
+  background: #555;
+  border: 1px solid #555;
+  border-radius: 5px;
+}
+
+#portal:hover{
+  background: #999;
+  color: #fff;
+  border: 1px solid #999;
 }
 .main{
   width: 100%;
@@ -223,8 +267,11 @@ nav a:hover{
   
 }
 
-
+.hoi{
+  border-top: 1px solid #999;
+}
 .names{
+  font-weight: 550;
   color: #333;
   font-style: italic;
 }
@@ -268,7 +315,7 @@ nav a:hover{
   background: #333;
   color: #fff;
   border-radius: 5px;
-  width: 10rem;
+  width: 13rem;
   border: 1px solid #333;
   transition: .3s ease;
 }
@@ -295,7 +342,7 @@ nav a:hover{
 .announcements{
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
-  border-top: 10px solid #555;
+  border-top: 5px solid #555;
   display: flex;
   flex-direction: column;
   gap: 22px;
@@ -350,7 +397,7 @@ li{
 .about-wrapper{
   display: flex;
   justify-content: space-between;
-  width: 80%;
+  width: 90%;
   flex-wrap: wrap;
   gap: 22px;
 }
@@ -496,6 +543,72 @@ li{
 .value-card:hover{
   transform: translateY(-4px);
 }
+
+
+
+.why{
+  border-top: 1px solid #666;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+  align-items: center;
+}
+
+.why button{
+  display: flex;
+  align-self: flex-start;
+}
+
+.why h1{
+
+  color: #000;
+}
+
+.why-content-wrapper{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+  width: 100%;
+}
+
+.why-cards{
+  flex-grow: 1;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 22rem;
+  height: 20rem;
+}
+
+.why-image{
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  width: 100%;
+  height: 22rem;
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.why-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.why-content{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  
+}
+.why-content p,
+.why-content h2{
+  color: #000;
+}
+
 
 footer{
   position: relative;
@@ -679,7 +792,13 @@ footer h2{
  }
 }
 
+@media screen and (min-width:768px){
+  .menu{
+    display: none !important;
+  }
+}
 @media screen and (max-width:768px){
+  
   .menubtn{
   display: block;
   

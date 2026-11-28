@@ -14,7 +14,7 @@ function AboutComponent() {
                         <img src={aboutimg2} alt="About image" />
                     </div>
                 <div className="about-card">
-                    <h1 className='about-headline'>What's Mwamba</h1>
+                    <h1 className='about-headline'>RCEA Mwamba</h1>
                    <p>RCEA Mwamba Senior School is a faith-based school guided by the motto Arise and Shine. We provide quality education that shapes learners academically, morally, and spiritually.Our learners live by Discipline, Hard Work, Commitment, Team Work, Coherence, and God Fearing — and are prepared to lead, serve, and shine</p>
 <br />
                    

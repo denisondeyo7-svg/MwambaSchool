@@ -18,8 +18,13 @@ function Advice() {
                         <h2><strong>Mwamba</strong> is more than a school. It is a home where discipline builds character, and hard work builds futures. <span className='den'>Arise and Shine!</span> "</h2>
                         
                         <br />
-                        <p className='names'>Mary Sifuna</p>
-                        <small className='role'>Principal, Mwamba Senior Sec</small>
+                        
+                        
+                        <div className="hoi">
+                            <br />
+                            <p className='names'>Madam Bilha Ludeki</p>
+                            <small className='role'>Principal, Mwamba Senior Secondary School</small>
+                        </div>
                     </div>
                 </div>
             </div>

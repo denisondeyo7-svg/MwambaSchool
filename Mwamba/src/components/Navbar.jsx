@@ -1,5 +1,8 @@
 import logo from '../assets/logo.webp'
+import { useState } from 'react';
 function navbar() {
+
+    const [isopen,setopen]=useState(false);
     return (
         <header>
             <div className="header-content">
@@ -17,16 +20,34 @@ function navbar() {
                 <nav>
                     <a href="#Home">Home</a>
                     <a href="#About">About</a>
-                    <a href="">Administration</a>
-                    <a href="">Contact</a>
+                    <a href="">Life</a>
+                    <a href="">Admission</a>
+                    <a href="">Updates</a>
+                    <a href="#Contact">Contact</a>
                     <a href="">Portal</a>
                 
                 </nav>
 
-                <div className="menubtn">
+                <div className="menubtn" onClick={()=>setopen(!isopen)}>
                     <i className='fas fa-bars'></i>
+
+
+                    
                 </div>
             </div>
+
+            {isopen &&(
+                <div className="menu">
+                    <a href="#Home"onClick={()=>setopen(false)}>Home</a>
+                    <a href="#About"onClick={()=>setopen(false)}>About</a>
+                    <a href="">Life</a>
+                    <a href="">Admission</a>
+                    <a href="">Updates</a>
+                    <a href="#Contact"onClick={()=>setopen(false)}>Contact</a>
+                    <button id="portal">Portal</button>
+                    <br />
+                </div>)
+            }
             
         </header>
     );
