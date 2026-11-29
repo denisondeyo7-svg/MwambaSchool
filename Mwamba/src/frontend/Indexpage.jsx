@@ -4,6 +4,7 @@ import Announcements from '../components/Announcements';
 import AboutComponent from '../components/AboutComponent';
 import Advice from '../components/Advice';
 import Why from '../components/Why';
+import History from '../components/History';
 function Indexpage() {
     return (
         <div className="main"id='Home'>
@@ -32,7 +33,8 @@ function Indexpage() {
                         </div>
                     </div>
                 </div>
-                <br />
+                
+                <History/><br />
                 <Advice/><br />
                 <Announcements/>
              

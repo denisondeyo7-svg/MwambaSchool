@@ -44,7 +44,7 @@ function navbar() {
                     <a href="">Admission</a>
                     <a href="">Updates</a>
                     <a href="#Contact"onClick={()=>setopen(false)}>Contact</a>
-                    <button id="portal">Portal</button>
+                    <button id="portal">Portal <i className='fas fa-arrow-right'></i> </button>
                     <br />
                 </div>)
             }

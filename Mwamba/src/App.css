@@ -105,18 +105,21 @@ nav a:hover{
 
 .menu a{
   padding: 14px 20px;
+  margin-left: 12px;
   color: #333;
   font-weight: 550;
 }
 
 .menu a:hover{
-  background: #555;
+  width: 87%;
+  border-radius: 5px;
+  background: #999;
   color: #fff;
 }
 
 #portal{
   padding: 10px;
-  width: 90%;
+  width: 95%;
   display: flex;
   align-self: center;
   align-items: center;
@@ -131,9 +134,77 @@ nav a:hover{
 }
 
 #portal:hover{
-  background: #999;
-  color: #fff;
-  border: 1px solid #999;
+  transform: translateY(-5px);
+}
+
+.history{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 42px;
+  width: 100%;
+  background: whitesmoke;
+}
+.history-cards1,
+.history-cards{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  width: 90%;
+}
+
+.history-cards1 .history-card{
+  background: #eeecec;
+  border-left: 5px solid goldenrod;
+}
+.history-card{
+  
+  background: #fff;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #888;
+  width: 15rem;
+  transition: .3s ease;
+
+}
+
+.history-card:hover{
+  box-shadow: 0 5px 10px #999;
+}
+.card-icon{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #9999;
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+  color: #555;
+  padding: 15px;
+  font-size: 22px;
+}
+
+.history-card-content{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.history-card-content small{
+  color: #555;
+  letter-spacing: 2px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.history-card-content h2,
+.history-card-content p{
+  color: #333;
+  
+
 }
 .main{
   width: 100%;
