@@ -156,7 +156,7 @@ nav a:hover{
 .history-cards1 .history-card{
   background: #eeecec;
   border-top: 5px solid goldenrod;
-  width: 15rem;
+  width: 14rem;
 }
 .history-card{
   
@@ -168,7 +168,7 @@ nav a:hover{
   padding: 15px;
   border-radius: 10px;
   box-shadow: 0 0 5px #888;
-  width: 15rem;
+  width: 14rem;
   transition: .3s ease;
 
 }
