@@ -10,7 +10,7 @@ function Why() {
     ];
     return (
         <div className='why'>
-            <h2>Life at School</h2>
+            
             <h1>Beyond the <span className='dams'>classroom</span></h1>
             <div className="why-content-wrapper">
                 
