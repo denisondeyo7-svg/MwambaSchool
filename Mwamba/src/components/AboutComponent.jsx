@@ -1,6 +1,6 @@
-import aboutimg from '../assets/teachers.jpg'
-import aboutimg1 from '../assets/students.jpg'
-import aboutimg2 from '../assets/principal.jpg'
+import aboutimg from '../assets/teachers.webp'
+import aboutimg1 from '../assets/students.webp'
+import aboutimg2 from '../assets/g&c.webp'
 function AboutComponent() {
     return (
         <div className="about" id='About'>

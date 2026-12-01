@@ -20,7 +20,7 @@ function Corevalues() {
                     <div className="value-card"key={value.num}>
                         <i className={value.open}></i>
                             <h2 className="logo-card"><i className={value.i}></i></h2>
-                            <h2>{value.val}</h2>  
+                            <p className="reasonp">{value.val}</p>  
                             <p>{value.message}</p>
                         <i className={value.close}></i>
                     </div>

@@ -16,8 +16,9 @@ function Contact() {
                             <i className="fas fa-phone"></i>
 
                             <div className="detail">
-                                <small>Phone</small>
+                             
                                 <a href="tel:+254722438587">254722438587</a>
+                                <a href="tel:+254143407447">0143407447</a>
                             </div>
                         </div>
 

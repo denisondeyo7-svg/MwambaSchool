@@ -1,9 +1,9 @@
 
-import principal from '../assets/principal.jpg'
+import principal from '../assets/principal_enhanced.webp'
 function Advice() {
     return (
         <div className="advice">
-            <h1>From <span className='dams'>Principal</span></h1>
+            <h1>Warm <span className='dams'>Welcome</span></h1>
             <br /><br />
             <div className="advice-wrapper">
                 <div className="advice-img">
@@ -14,8 +14,8 @@ function Advice() {
                     <div className="advice-content">
                         
                     
-                        <p>Welcome to Mwamba Senior School.</p><br />
-                        <h2><strong>Mwamba</strong> is more than a school. It is a home where discipline builds character, and hard work builds futures. <span className='den'>Arise and Shine!</span> "</h2>
+                        <h1>From Principal</h1><br />
+                        <h2><strong>Mwamba</strong> is more than a school.<br /> <br />It is a home where discipline builds character, and hard work builds futures. <span className='den'>Arise and Shine!</span> "</h2>
                         
                         <br />
                         

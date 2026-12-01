@@ -1,4 +1,4 @@
-import logo from '../assets/logo.webp'
+import logo from '../assets/school_crest_enhanced.webp'
 import { useState } from 'react';
 function navbar() {
 
@@ -29,7 +29,7 @@ function navbar() {
                 </nav>
 
                 <div className="menubtn" onClick={()=>setopen(!isopen)}>
-                    <i className='fas fa-bars'></i>
+                    <i className={isopen ?'fas fa-x' :'fas fa-bars'}></i>
 
 
                     

@@ -10,10 +10,10 @@ function History() {
     ]
 
     const stats=[
-        {no:"1",i:"fas fa-graduation-cap",title:"Students",p:"120 +"},
+        {no:"1",i:"fas fa-graduation-cap",title:"Students",p:"150 +"},
         {no:"2",i:"fas fa-user-tie",title:"Teachers",p:"12 +"},
         {no:"3",i:"fas fa-layer-group",title:"Classess",p:"12"},
-        {no:"4",i:"fas fa-hammer",title:"Staff Members",p:"5"}
+        {no:"4",i:"fas fa-hammer",title:"Staff Members",p:"8"}
     ]
     return (
         <div className="history">

@@ -14,7 +14,7 @@ header{
   position: fixed;
   top: 0;
   width: 100%;
-  background: #555;
+  background: #d6a63c;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -82,6 +82,71 @@ nav a:hover{
   
 }
 
+
+.chat{
+  position: fixed;
+  right: 22px;
+  bottom: 25px;
+  box-shadow:  0 0 2px  #222;
+  background: #123b66;
+  border-radius: 20px;
+  height: 2.5rem;
+  width: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px;
+  z-index: 1000;
+
+  
+
+}
+
+.chat i{
+  font-size: 22px;
+  color: #fff;
+}
+
+.chat-box{
+  padding: 15px;
+  position: fixed;
+  background: #f5f4fa;
+  box-shadow: 0 0 5px #999;
+  right: 1.4rem;
+  bottom: 5.5rem;
+  display: flex;
+  width: 13rem;
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  align-items: self-start;
+    border-radius: 12px;
+}
+
+.channel{
+  width: 90%;
+  background: #123b66;
+  padding: 10px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.channel i{
+  color: fff;
+}
+
+.channel a{
+  cursor: pointer;
+  color: #fff;
+  text-decoration: none;
+}
+.chat-box small{
+  padding: 10px;
+  color: #333;
+}
+
+
 .menubtn{
   display: none;
   padding: 10px;
@@ -128,13 +193,13 @@ nav a:hover{
   position: relative;
   top: 1rem;
   transition: .3s ease;
-  background: #555;
-  border: 1px solid #555;
+  background: #123b66;
+  color: #fff;
   border-radius: 5px;
 }
 
 #portal:hover{
-  transform: translateY(-5px);
+  transform: translateY(-3px);
 }
 
 .history{
@@ -154,8 +219,8 @@ nav a:hover{
 }
 
 .history-cards1 .history-card{
-  background: #eeecec;
-  border-top: 5px solid goldenrod;
+  background: #f5f4fa;
+  border-top: 5px solid #123b66;
   width: 14rem;
 }
 .history-card{
@@ -184,7 +249,7 @@ nav a:hover{
   border-radius: 50%;
   width: 12px;
   height: 12px;
-  color: #555;
+  color: #123b66;
   padding: 15px;
   font-size: 22px;
 }
@@ -384,11 +449,11 @@ nav a:hover{
   padding: 15px;
   border: none;
   font-size: 16px;
-  background: #333;
+  background: #123b66;
   color: #fff;
   border-radius: 5px;
   width: 13rem;
-  border: 1px solid #333;
+  border: 1px solid #123b66;
   transition: .3s ease;
 }
 
@@ -407,7 +472,9 @@ nav a:hover{
   text-decoration: underline;
 }
 .dams{
-  color: goldenrod;
+  color: #d6a63c;
+  font-style: italic;
+  text-decoration: underline;
   font-family: serif;
 }
 
@@ -461,6 +528,62 @@ li{
   border-radius: 10px;
   border-bottom: 1px solid goldenrod;
 }
+
+.reasons{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 66px;
+}
+
+.reasons h2{
+  color: #000;
+}
+
+.reasons-card-container{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 90%;
+}
+
+.reasons-card{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 10px;
+  box-shadow: 0 0 6px #999;
+  border-radius: 8px;
+  height: 12rem;
+  width: 14rem;
+  flex-grow: 1;
+  border-top: 5px solid #123b66;
+  transition: .3s ease;
+}
+
+.reasons-card:hover{
+  transform: translateY(-5px);
+}
+
+.reasons-card p{
+  color: #333;
+}
+
+.icon-card i{
+  color: #000;
+  font-size: 22px;
+  background: #123b6641;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.reasonp{
+  color: #123b66;
+  font-weight: 550;
+  font-size: 18px;
+}
 .about{
   height: auto;
   width: 100%;
@@ -472,7 +595,11 @@ li{
 .about h1{
   color: #000;
 }
-
+.about-headline{
+  font-style: italic;
+  color: #123b66 !important;
+  font-family: serif;
+}
 .about-wrapper{
   display: flex;
   justify-content: space-between;
@@ -615,7 +742,7 @@ li{
 .logo-card{
   padding: 10px;
   font-size: 22px;
-  background: #999;
+  background: #123b6659;
   border-radius: 10px;
   width: 35px;
 }
@@ -645,7 +772,9 @@ li{
   color: #000;
 }
 
-.why-content-wrapper{
+.why-content-wrapper{  
+  position: relative;
+  top: 2rem;
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -658,7 +787,7 @@ li{
   padding: 10px;
   display: flex;
   flex-direction: column;
-  gap: 17px;
+
   width: 20rem;
   height: 20rem;
 }
@@ -667,27 +796,112 @@ li{
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
   width: 100%;
-  height: 22rem;
+  height: auto;
   overflow: hidden;
-  border: 1px solid #333;
+  box-shadow: 0 0 5px #999;
 }
 
 .why-image img{
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: .3s ease;
+}
+
+.why-image img:hover{
+  scale: 1.02;
 }
 
 .why-content{
+  padding: 12px;
+  box-shadow: 0 0 5px #999;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-bottom: 5px solid #123b66;
   
 }
 .why-content p,
 .why-content h2{
   color: #000;
 }
+
+.admision{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admision-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  border-radius: 10px;
+  padding: 10px;
+  background: #123b66;
+}
+.adm{
+  color: #d4d4d4;
+  padding: 10px;
+  letter-spacing: 2px;
+}
+.adm-content{
+  width: 90%;
+}
+
+.adm-content h1{
+  line-height: 110%;
+  color: #fff;
+}
+
+.adm-content p{
+  line-height: 110%;
+  color: #fff;
+}
+
+.adm-actions{
+  display: flex;
+  gap: 22px;
+}
+
+#enquirybtn{
+  padding: 15px;
+  border-radius: 10px;
+  color: #123b66;
+  background: #fff;
+  border: 1px solid #fff;
+  min-width: 10rem;
+  transition: .3s ease;
+  font-size: 16px;
+}
+
+#callbtn{
+  padding: 15px;
+  border-radius: 10px;
+  color: #fff;
+  background: transparent;
+  border: 1px solid #fff;
+  min-width: 10rem;
+  transition: .3s ease;
+  font-size: 16px;
+}
+
+#enquirybtn:hover{
+  background: #ffffff1c;
+  color: #fff;
+}
+
+#callbtn:hover{
+  background: #ffffff1c;
+  color: #fff;
+}
+
+
+
 
 
 footer{
@@ -857,6 +1071,11 @@ footer h2{
 }
 
 
+
+
+
+
+
 @media screen and (max-width:360px){
  .actions{
   align-items: center;
@@ -878,7 +1097,12 @@ footer h2{
   }
 }
 @media screen and (max-width:768px){
-  
+  .adm-actions{
+    flex-direction: column;
+  }
+  .why-cards{
+    height: 400px;
+  }
   .menubtn{
   display: block;
   
