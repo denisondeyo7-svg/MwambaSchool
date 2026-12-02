@@ -27,11 +27,11 @@ function Indexpage() {
                         <h2 className='vision'> Arise  <span className='dams'>&</span> Shine .</h2>
                         <div className="actions">
                             <a href="">
-                                <button id="about_btn">Learn More  <i className="fas fa-arrow-right"></i></button>
+                                <button id="about_btn">Explore More  <i className="fas fa-arrow-right"></i></button>
                             </a>
 
                             <a href="">
-                                <button id="contact_btn">Contact us <i className="fas fa-phone"></i></button>
+                                <button id="contact_btn">Contact School <i className="fas fa-phone"></i></button>
                             </a>
                         </div>
                     </div>

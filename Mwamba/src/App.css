@@ -318,6 +318,7 @@ nav a:hover{
 
 .vision{
   text-align: center;
+  color: #fff;
 }
 
 .school-name{
@@ -691,6 +692,51 @@ li{
   color: #333;
 }
 
+
+
+.faqs{
+  position: relative;
+  top: 3rem;
+  width: 100%;
+  display: flex;
+  gap: 33px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.faqs-container{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 33px;
+
+}
+
+.faqs-card{
+  padding: 10px;
+  color: #fff;
+  box-shadow: 0 0 10px #999;
+  border-radius: 10px;
+  width: 90%;
+}
+
+.faqs-card p{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #333;
+}
+
+.opinion{
+  padding: 10px;
+  color: #123b66 !important;
+}
+.faqs h2{
+  color: #000;
+}
 .values{
   background: #d1d1d1;
   width: 100%;
