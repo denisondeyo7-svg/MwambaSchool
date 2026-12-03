@@ -156,6 +156,7 @@ nav a:hover{
   padding: 10px;
   border:  1px solid #fff;
   border-radius: 4px;
+  margin-right: 12px;
 }
 .menubtn i{
   color: #fff;
@@ -176,7 +177,7 @@ nav a:hover{
   padding: 14px 20px;
   margin-left: 12px;
   color: #333;
-  font-weight: 550;
+  text-decoration: none;
 }
 
 .menu a:hover{
@@ -187,6 +188,7 @@ nav a:hover{
 }
 
 #portal{
+  border-top: none;
   padding: 10px;
   width: 95%;
   display: flex;
@@ -689,6 +691,7 @@ li{
 }
 .about-value h1{
   color: #000;
+  line-height: 110%;
 }
 .about-value-content{
   display: flex;
@@ -1320,6 +1323,17 @@ footer h2{
  #about_btn{
   flex-grow: 1;
   min-width: 15rem;
+ }
+
+
+ .header-school-name{
+  display: none;
+ }
+ .mainfooter{
+  display: grid !important;
+  grid-template-columns: repeat(1,1fr) !important;
+  padding: 12px;
+  gap: 21px;
  }
 }
 

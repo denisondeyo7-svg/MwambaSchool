@@ -53,7 +53,7 @@ function Schoollife() {
     return (
         <div className="life">
             <br />
-             <h1 className="animate"> Beyond the <span className="dams">classroom</span></h1>
+             <h1 className="animate"> Beyond  <span className="dams">classroom</span></h1>
 
              <div className="life-container">
                 

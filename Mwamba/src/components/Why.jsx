@@ -13,7 +13,7 @@ function Why() {
     return (
         <div className='why'>
             <br />
-            <h1>Beyond the <span className='dams'>classroom</span></h1>
+            <h1>Beyond <span className='dams'>classroom</span></h1>
             <div className="why-content-wrapper">
                 
                 {reasons.map((reason)=>(
