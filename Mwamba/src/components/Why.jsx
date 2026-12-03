@@ -1,7 +1,7 @@
-import p1 from '../assets/Innovation & STEM.webp'
-import p2 from '../assets/students.jpg'
-import p3 from '../assets/g&c.webp'
-
+import p1 from '../assets/InnovationSTEM.webp'
+import p2 from '../assets/students.webp'
+import p3 from '../assets/gc.webp'
+import { Link } from 'react-router-dom';
 function Why() {
 
     const reasons=[
@@ -30,7 +30,7 @@ function Why() {
                 ))}
             </div>
                 <br />
-                <button id='Explore'>Explore School Life    <i className='fas fa-arrow-right'></i></button>
+                <Link to="/SchoolLife"id='Explore'>Explore School Life    <i className='fas fa-arrow-right'></i></Link>
             <br />
         </div>
     );

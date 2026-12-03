@@ -1,5 +1,5 @@
 
-import principal from '../assets/principal_enhanced.webp'
+import principal from '../assets/principalenhanced.webp'
 function Advice() {
     return (
         <div className="advice">

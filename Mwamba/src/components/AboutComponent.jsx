@@ -1,6 +1,7 @@
 import aboutimg from '../assets/teachers.webp'
 import aboutimg1 from '../assets/students.webp'
-import aboutimg2 from '../assets/g&c.webp'
+import aboutimg2 from '../assets/gc.webp'
+import { Link } from 'react-router-dom';
 function AboutComponent() {
     return (
         <div className="about" id='About'>
@@ -18,7 +19,7 @@ function AboutComponent() {
                    <p>RCEA Mwamba Senior School is a faith-based school guided by the motto Arise and Shine. We provide quality education that shapes learners academically, morally, and spiritually.Our learners live by Discipline, Hard Work, Commitment, Team Work, Coherence, and God Fearing — and are prepared to lead, serve, and shine</p>
 <br />
                    
-                <button id='Explore'>Explore More <i className='fas fa-arrow-right'></i></button>
+                <Link to="/About"id='Explore'>Explore More <i className='fas fa-arrow-right'></i></Link>
                 </div>
             </div>
         </div>

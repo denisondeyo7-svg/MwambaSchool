@@ -1,11 +1,12 @@
+import Nav from "../components/Navbar1";
 
-
-function Contact() {
+function Contactpage() {
     return (
         <div className="contact"id='Contact'>
+            <Nav/>
             <br /><br /><br /><br />
 
-            <h1>Contact <span className="dams">Us</span> </h1>
+            <h1 className="animate">Get in <span className="dams"> Touch</span> </h1>
             <br /><br />
             
             <div className="contact-card">
@@ -16,7 +17,7 @@ function Contact() {
                             <i className="fas fa-phone"></i>
 
                             <div className="detail">
-                             
+                               <small>Call</small>
                                 <a href="tel:+254722438587">254722438587</a>
                                 <a href="tel:+254143407447">0143407447</a>
                             </div>
@@ -53,15 +54,24 @@ function Contact() {
 
                 <div className="contact-card2">
                     <h2>Send a message</h2>
+                    <p>Share your enquiry and the school office will respond through the contact details you provide.</p>
                     <form action="">
-                        <div className="input">
-                            <input type="text"name="firstname"placeholder="Enter your firsttname"required />
+                        <div className="names">
+                            <div className="input">
+                                <input type="text"name="firstname"placeholder="Enter your firsttname"required />
+                            </div>
+
+                            <div className="input">
+                                <input type="text"name="lastname" placeholder="Enter your lastname"required />
+                            </div>
                         </div>
+
                         <div className="input">
-                            <input type="text"name="lastname" placeholder="Enter your lastname"required />
+                            <input type="email"name="email" placeholder="Enter your email address"required />
                         </div>
+
                         <div className="input">
-                            <input type="tel"name="phone" placeholder="Enter your phone"required />
+                            <input type="tel"name="phone" placeholder="Enter your phone number"required />
                         </div>
 
                         <div className="input">
@@ -77,4 +87,4 @@ function Contact() {
     );
 }
 
-export default Contact;
+export default Contactpage;

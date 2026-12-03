@@ -7,6 +7,7 @@ import Why from '../components/Why';
 import History from '../components/History';
 import Chat from '../components/Chat';
 import Reasons from '../components/Reasons';
+import { Link } from 'react-router-dom';
 function Indexpage() {
     return (
         <div className="main"id='Home'>
@@ -26,13 +27,11 @@ function Indexpage() {
                         
                         <h2 className='vision'> Arise  <span className='dams'>&</span> Shine .</h2>
                         <div className="actions">
-                            <a href="">
-                                <button id="about_btn">Explore More  <i className="fas fa-arrow-right"></i></button>
-                            </a>
-
-                            <a href="">
-                                <button id="contact_btn">Contact School <i className="fas fa-phone"></i></button>
-                            </a>
+                           
+                                <Link to="/About" id="about_btn">Explore More  <i className="fas fa-arrow-right"></i></Link>
+                                                        
+                                <Link to="/Contact" id="contact_btn">Contact School <i className="fas fa-phone"></i></Link>
+                           
                         </div>
                     </div>
                 </div>

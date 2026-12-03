@@ -32,6 +32,10 @@ header{
   justify-content: space-between;
 
 }
+#home{
+  cursor: pointer;
+  text-decoration: none;
+}
 .header-logo{
   display: flex;
   align-items: center;
@@ -419,6 +423,8 @@ nav a:hover{
   color: #666;
 }
 #contact_btn{
+  text-decoration: none;
+  text-align: center;
   color: #fff;
   border-radius: 10px;
   min-width: 10rem;
@@ -428,8 +434,13 @@ nav a:hover{
   font-size: 16px;
   border: 1px solid goldenrod;
 
+
 }
+
+
 #about_btn{
+  text-decoration: none;
+  text-align: center;
   color: #000;
   font-size: 16px;
   background: #fff;
@@ -447,6 +458,8 @@ nav a:hover{
 }
 
 #Explore{
+  text-decoration: none;
+  text-align: center;
   padding: 15px;
   border: none;
   font-size: 16px;
@@ -465,12 +478,13 @@ nav a:hover{
 }
 #contact_btn:hover{
   background: #00000059;
-  transform: translateY(-4px);
+  
 }
 .den{
   font-family: serif;
   font-style: italic;
   text-decoration: underline;
+  color: #123b66;
 }
 .dams{
   color: #d6a63c;
@@ -585,6 +599,10 @@ li{
   font-weight: 550;
   font-size: 18px;
 }
+.aboutpage{
+  gap: 22px;
+}
+.aboutpage,
 .about{
   height: auto;
   width: 100%;
@@ -592,6 +610,99 @@ li{
   flex-direction: column;
   align-items: center;
 }
+
+.animate{
+  animation-delay: 2s;
+  color: #000;
+  animation: fade 1s ease ;
+}
+
+.about_page_wrapper{
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 90%;
+
+}
+
+.location-card{
+  display: flex;
+  gap: 22px;
+  flex-direction: column;
+  padding: 10px;
+  border-radius: 8px;
+  
+}
+.location-card p,
+.location-card h2{
+  color: #000;
+
+}
+
+.location-card i{
+  color: #123b66;
+  font-size: 33px;
+}
+
+.cards-container{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.school-card{
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 10rem;
+  flex-grow: 1;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 0 5px #999;
+  border-radius: 10px;
+  transition: .3s ease;
+}
+
+.school-card:hover{
+  box-shadow:  0 2px 22px #999;
+}
+.school-card i{
+  color: #123b66;
+  font-size: 22px;
+  padding: 10px;
+  border-radius: 50%;
+  background: #123b6634;
+}
+.school-card h2{
+  color: #333;
+}
+.school-card p{
+  color: #333;
+}
+
+
+.about-value{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  
+}
+.about-value h1{
+  color: #000;
+}
+.about-value-content{
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+
+
+}
+
+.about-value-content .school-card{
+  border-bottom: 5px solid #123b66;
+  min-width: 18rem;
+}
+
 
 .about h1{
   color: #000;
@@ -763,10 +874,10 @@ li{
   gap: 12px;
   padding: 12px;
   width: 18rem;
-  min-height: 16rem;
+  min-height: 10rem;
   box-shadow:  0 0 5px #999;
   background: #fff;
-  border-left: 6px solid goldenrod;
+  border-top: 5px solid #123b66;
   border-radius: 10px;
   transition: .3s ease;
   flex-grow: 1;
@@ -788,10 +899,13 @@ li{
 .logo-card{
   padding: 10px;
   font-size: 22px;
-  background: #123b6659;
-  border-radius: 10px;
+  background: #123b6631;
+  border-radius: 50%;
   width: 35px;
+ 
 }
+
+
 
 .value-card:hover{
   transform: translateY(-4px);
@@ -926,6 +1040,8 @@ li{
 }
 
 #callbtn{
+  text-align: center;
+  text-decoration: none;
   padding: 15px;
   border-radius: 10px;
   color: #fff;
@@ -1028,7 +1144,7 @@ footer h2{
   width: 500px;
   box-shadow: 0 0 5px #999;
 }
-
+.contact-card2 p,
 .contact-card2 h2,
 .contact-card1 h2{
   color: #333;
@@ -1096,7 +1212,17 @@ footer h2{
   outline: none;
   
 }
+.names{
+  display: flex;
+  gap: 12px;
+  width: auto;
+  justify-content: space-betweens;
+}
 
+.names input{
+
+  width: 60% !important;
+}
 .contact-card2 form .input #message{
   width: 90%;
   padding: 14px;
@@ -1116,11 +1242,71 @@ footer h2{
   width: 90%;
 }
 
+.life{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-items: center;
+}
 
+.life h1{
+  color: #000;
+}
 
+.life-container{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
 
+}
 
+.life-container p{
+  color: #333;
+}
 
+.life-cards{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+}
+
+.life-card{
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #999;
+  border-bottom: 5px solid #123b66;
+  background: #fff;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: .3s ease;
+  width: 18rem;
+  min-height: 12rem;
+}
+
+.life-card:hover{
+  box-shadow:  0 0 15px #999;
+}
+.life-card p{
+  color: #333;
+}
+
+.life-card i{
+  color: #123b66;
+  font-size: 22px;
+  padding: 10px;
+  border-radius: 50%;
+  background: #123b6642;
+}
+
+.life-card h2{
+  color: #333;
+}
 
 @media screen and (max-width:360px){
  .actions{

@@ -1,11 +1,15 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
 import Indexpage from './frontend/Indexpage'
-import About from './frontend/About'
 import Faqs from './components/Faqs'
 import Values from './components/Values'
 import Footer from './components/Footer'
-import Contact from './components/Contact'
 import Admision from './frontend/Admision'
-import About_school from './frontend/About_school'
+import AboutRCEA from './frontend/AboutRCEA'
+import Contactpage from './frontend/Contactpage'
+
+
+import Life from './frontend/Life'
 import './App.css'
 
 function App() {
@@ -14,16 +18,52 @@ function App() {
     <>
   
       <Indexpage/>
-      <About/>
+      
       <Values/>
       <br /><br />
       <Admision/>
       <br />
       <Faqs/>
-      <Contact/>
+      <br /><br /><br />
       <Footer/>
     </>
   )
 }
 
-export default App
+
+function Students(){
+
+  return(
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={
+          <App/>
+          } />
+        <Route path="/About" element={
+          <>
+            <AboutRCEA/>
+            <Footer/>
+          </>
+        }/>
+
+        <Route path="/Contact" element={
+          <>
+            <Contactpage/>
+            <Footer/>
+          </>
+        }/>
+
+        <Route path="/SchoolLife" element={
+          <>
+            <Life/>
+            <Footer/>
+          </>
+        }/>
+
+      </Routes>
+    </BrowserRouter>
+  )
+
+}
+
+export default Students

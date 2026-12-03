@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 function AdmisionComponet() {
     return (
         <div className="admision">
@@ -10,7 +10,7 @@ function AdmisionComponet() {
     <br /><br />
                     <div className="adm-actions">
                         <button id="enquirybtn">Enquire About Admission</button>
-                        <button id="callbtn">Contact the School</button>
+                        <Link to="/Contact" id="callbtn">Contact the School</Link>
                     </div>
                 <br />
                 </div>
