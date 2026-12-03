@@ -1,4 +1,4 @@
-import logo from '../assets/logo.webp'
+import logo from '../assets/school_crest_enhanced.webp'
 import { useState } from 'react';
 import {Link }from 'react-router-dom'
 function navbar() {
@@ -26,8 +26,8 @@ function navbar() {
                     <Link to="/SchoolLife">Life</Link>
                     <a href="">Admission</a>
                     <a href="">Updates</a>
-                    <a href="">Gallery</a>
-                    <a href="#Contact">Contact</a>
+                    <Link to="/Gallery">Gallery</Link>
+                    <Link to="/Contact">Contact</Link>
                     <a href="">Portal</a>
                 
                 </nav>
@@ -47,8 +47,8 @@ function navbar() {
                     <Link to="/SchoolLife"onClick={()=>setopen(false)}>Life</Link>
                     <a href="">Admission</a>
                     <a href="">Updates</a>
-                    <a href="">Gallery</a>
-                    <a href="#Contact"onClick={()=>setopen(false)}>Contact</a>
+                    <Link to="/Gallery"onClick={()=>setopen(false)}>Gallery</Link>
+                    <Link to="/Contact"onClick={()=>setopen(false)}>Contact</Link>
                     <button id="portal">Portal <i className='fas fa-arrow-right'></i> </button>
                     <br />
                 </div>)

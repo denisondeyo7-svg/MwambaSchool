@@ -1,6 +1,23 @@
+import p1 from '../assets/InnovationSTEM.webp'
+import p2 from '../assets/students.webp'
+import p3 from '../assets/gc.webp'
+import p4 from '../assets/env.webp'
+import p5 from '../assets/WhatsApp Image 2026-11-28 at 20.31.22 (1).jpeg'
+import p6 from '../assets/WhatsApp Image 2026-11-29 at 22.28.41.jpeg'
 
 
 function Schoollife() {
+
+    const reasons=[
+        {number:"1",image:p1,i:"fas fa-flask",title:"Innovation & STEM",more:"Students are involved into participation of different co-curricular activities"},
+        {number:"2",image:p2,i:"fas fa-cross",title:"Religion",more:"We grow in faith ,good character and reverence for God ."},
+        {number:"3",image:p3,i:"fas fa-graduation-cap",title:"Guiding & Counselling",more:"We practise democracy through selection of different student leaders in a peaceful way."},
+        {number:"4",image:p4,i:"fas fa-droplet",title:"Environment Conservation",more:"We encourage environmental conservation for a better tomorrow."},
+        {number:"5",image:p5,i:"fas fa-user-tie",title:"Leadership",more:"Taking initiative, guiding others, and shaping a positive community."},
+        {number:"6",image:p6,i:"fas fa-bullseye",title:"Debate and public speaking",more:"Learners practise confidence, critical thinking and communication."},
+        
+    ];
+
     const activities=[
         {
             no:"1",
@@ -69,7 +86,27 @@ function Schoollife() {
                     ))}
                 </div>
              </div>
+<br />
 
+            <div className="gallery">
+                <h1>Have a <span className="dams"> View</span></h1>
+
+                <div className="why-content-wrapper">
+                
+                {reasons.map((reason)=>(
+                    <div className="why-cards"key={reason.number}>
+                        <div className="why-image">
+                            <img src={reason.image} alt="School life in Mwamba senior secondary" />
+                        </div>
+                        <div className="why-content">
+                            <br />
+                            <p className='reasonp'> <i className={reason.i}></i>{reason.title}</p>
+                            <p>{reason.more}</p>
+                        </div>
+                    </div>
+                ))}
+            </div>
+            </div>
              <br /><br /><br />
         </div>
     );

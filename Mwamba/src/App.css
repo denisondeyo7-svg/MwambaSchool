@@ -14,7 +14,7 @@ header{
   position: fixed;
   top: 0;
   width: 100%;
-  background: #d6a63c;
+  background: #626B75;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -325,8 +325,13 @@ nav a:hover{
 .vision{
   text-align: center;
   color: #fff;
+  letter-spacing: 2px;
 }
 
+.vision .dams{
+  color: goldenrod !important;
+  font-size: 44px;
+}
 .school-name{
   line-height: 110%;
   text-align: center;
@@ -432,9 +437,9 @@ nav a:hover{
   min-width: 10rem;
   padding: 18px;
   transition: .3s ease;
-  background: goldenrod;
+  background: #626B75;
   font-size: 16px;
-  border: 1px solid goldenrod;
+  border: 1px solid #626B75;
 
 
 }
@@ -489,7 +494,7 @@ nav a:hover{
   color: #123b66;
 }
 .dams{
-  color: #d6a63c;
+  color: #123b66;
   font-style: italic;
   text-decoration: underline;
   font-family: serif;
@@ -843,6 +848,12 @@ li{
   justify-content: space-between;
   color: #333;
 }
+.gallery{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+}
 
 .opinion{
   padding: 10px;
@@ -952,7 +963,7 @@ li{
   flex-direction: column;
 
   width: 20rem;
-  height: 20rem;
+ height: 20rem;
 }
 
 .why-image{
@@ -1065,10 +1076,29 @@ li{
   color: #fff;
 }
 
+.gallery-page{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
 
+.gallery-page h1{
+  color: #000;
+}
 
+.gallery-container{
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 90%;
+}
 
-
+.gallery-cards{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
 footer{
   position: relative;
   top: auto;
@@ -1076,42 +1106,52 @@ footer{
   flex-direction: column;
   align-items: center;
   width: 100%;
-  background: #333;
+  background: #626B75;
 }
 
 footer h2{
-  padding: 25px;
+  font-weight: 550;
   color: #fff;
 }
 
+footer a{
+  text-decoration: none;
+  color: #dad9d9;
+}
 .mainfooter{
   padding: 10px;
   width: 85%;
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(4,1fr);
   padding: 12px;
   gap: 22px;
 }
 
 .footer-mission{
+  display: flex;
+  flex-direction: column;
   padding: 10px;
+  gap: 10px;
 
 }
 
 .footer-mission p{
-  color: #dedede;
+  color: #dad9d9;
 }
 
 .sub-footer{
-  padding: 10px;
-  text-align: center;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   color: #fff;
-  border-top: 1px solid #fff;
-  width: 90%;
+  border-top: 1px solid #bebaba;
+  width: 80%;
 }
 
 .sub-footer a{
   color: #fff;
+  font-size: 16px;
 }
 
 .contact{
@@ -1357,10 +1397,13 @@ footer h2{
     display: none;
   }
   .mainfooter{
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2,1fr) !important;
   }
 }
 @media screen and (max-width:900px){
+  .mainfooter{
+    grid-template-columns: repeat(3,1fr) ;
+  }
   .image{
     flex-grow: 1;
     

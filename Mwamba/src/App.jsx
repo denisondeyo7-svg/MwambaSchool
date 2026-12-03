@@ -10,6 +10,7 @@ import Contactpage from './frontend/Contactpage'
 
 
 import Life from './frontend/Life'
+import Gallery from './frontend/Gallery'
 import './App.css'
 
 function App() {
@@ -56,6 +57,13 @@ function Students(){
         <Route path="/SchoolLife" element={
           <>
             <Life/>
+            <Footer/>
+          </>
+        }/>
+
+        <Route path="/Gallery" element={
+          <>
+            <Gallery/>
             <Footer/>
           </>
         }/>

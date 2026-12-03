@@ -1,37 +1,51 @@
-
+import logo from '../assets/school_crest_enhanced.webp'
 function Footer() {
     return (
         <footer>
-
-            <h2>MWAMBA SENIOR SCHOOL</h2>
-            <br />
+<br /><br />
+            
             <div className="mainfooter">
                 <div className="footer-mission">
-                    <h2>About</h2>
-                    <p>RCEA Mwamba Senior School is a faith-based school guided by the motto Arise and Shine. We provide quality education that shapes learners academically, morally, and spiritually.Our learners live by Discipline, Hard Work, Commitment, Team Work, Coherence, and God Fearing — and are prepared to lead, serve, and shine.</p>
+                    <div className="header-logo">
+                        <div className="header-content-logo">
+                            <img src={logo} alt="logo" />
+                        </div>
+    
+                        <div className="header-school-name">
+                            <p className='name-of-school'>RCEA</p>
+                            <small>Arise and Shine</small>
+                        </div>
+                    </div>
+                        <p>Home where discipline builds character, and hard work builds futures .</p>
+                </div>
+                <div className="footer-mission">
+                    <h2>Explore</h2>
+                    <a href="">About RCEA</a>
+                    <a href="">Team</a>
+                    <a href="">School life</a>
                 </div>
 
                 <div className="footer-mission">
-                    <h2>Mission</h2>
-                    <p>To identify the potential in our learners and develop them into independent and useful members of the society .</p>
+                    <h2>Get in Touch</h2>
+                    <a href="">Admissions</a>
+                    <a href="">Finance</a>
+                    <a href="">News</a>
                 </div>
 
                 <div className="footer-mission">
-                    <h2>Vision</h2>
-                    <p>To produce an all-round person who is able to perform well academically, socially and spiritually as she/he faces challenges in the present society.</p>
+                    <h2>Contact</h2>
+                    <p><i className="fas fa-map-marker-alt"></i> Mwamba market ,200 metres off Eldoret - Malaba highway</p><br />
+                    <p><i className="fas fa-phone"></i><a href="tel:+254722438587">254722438587</a> <br /><a href="tel:+254143407447">254143407447</a></p><br />
+                    <p><i className="fa-regular fa-envelope"></i> <a href="mailto:mwambasecsch@gmail.com">mwambasecsch@gmail.com</a></p>
+                    
                 </div>
 
-                <div className="footer-mission">
-                    <h2>Motto</h2>
-                    <p>Arise & Shine .</p>
-                </div>
-
-                
+                                
             </div>
 
             <div className="sub-footer">
-                <small>Copyright 2026 Mwamba Sec School</small><br />
-                <small>Developed By <a href="https://denovatech.wuaze.com">Denis</a></small>
+                <small>©2026 Mwamba Sec School</small><br />
+                <small>Developed By <a href="https://denovatech.wuaze.com"target="_blank">Denis</a></small>
             </div>
             
         </footer>
