@@ -19,16 +19,16 @@ function Resetpassword() {
                 </div>
 
                 <div className="input">
-                    <input type={showPassword ? "text":"password"}name="password1" id="password"required/>
-                    <label htmlFor="password">New Password</label>
+                    <input type={showPassword ? "text":"password"}name="password1" id="password1"required/>
+                    <label htmlFor="password1">New Password</label>
                     <button id='toggle'onClick={()=>setShowPassword(!showPassword)}>
                         {showPassword ? "Hide":"Show"}
                     </button>
                 </div>
 
                 <div className="input">
-                    <input type={showPassword ? "text":"password"}name="password2" id="password"required/>
-                    <label htmlFor="password">Confirm Password</label>
+                    <input type={showPassword ? "text":"password"}name="password2" id="password2"required/>
+                    <label htmlFor="password2">Confirm Password</label>
                 </div>
 
                 <div className="forgot-links">

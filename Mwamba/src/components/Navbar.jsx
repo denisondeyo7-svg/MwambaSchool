@@ -22,7 +22,7 @@ function navbar() {
 
                 <nav>
                     <a href="#Home">Home</a>
-                    <a href="#About">About</a>
+                    <Link to="/About">About</Link>
                     <Link to="/SchoolLife">Life</Link>
                     <Link to="/Admissions">Admissions</Link>
                     <Link to="/Updates">Updates</Link>
@@ -44,7 +44,7 @@ function navbar() {
             {isopen &&(
                 <div className="menu">
                     <a href="#Home"onClick={()=>setopen(false)}>Home</a>
-                    <a href="#About"onClick={()=>setopen(false)}>About</a>
+                    <Link to="/About"onClick={()=>setopen(false)}>About</Link>
                     <Link to="/SchoolLife"onClick={()=>setopen(false)}>Life</Link>
                     <Link to="/Admissions"onClick={()=>setopen(false)}>Admissions</Link>
                     <Link to="/Updates"onClick={()=>setopen(false)}>Updates</Link>

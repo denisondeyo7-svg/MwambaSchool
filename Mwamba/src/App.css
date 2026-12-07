@@ -1,5 +1,6 @@
 body{
   margin: 0;
+  padding: 0;
   width: 100%;
   background: whitesmoke;
   height: 100vh;
@@ -17,8 +18,7 @@ header{
   background: #626B75;
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 10px;
+  justify-content: center;  
   border-bottom: 1px solid #fff;
   z-index: 1000;
 
@@ -66,6 +66,8 @@ header{
   color: #fff;
   
 }
+
+
 nav{
   display: none;
   display: flex;
@@ -334,11 +336,13 @@ nav a:hover{
   font-size: 44px;
 }
 .school-name{
+  font-style: italic;
   line-height: 110%;
   text-align: center;
   color: #fff;
   font-family: serif;
   animation: fade 1s ease;
+  width: 90%;
 }
 @keyframes fade {
   from{
@@ -1268,7 +1272,7 @@ footer a{
 .footer-mission{
   display: flex;
   flex-direction: column;
-  padding: 10px;
+ 
   gap: 10px;
 
 }
@@ -1490,6 +1494,12 @@ footer a{
 }
 
 @media screen and (max-width:360px){
+  .image{
+    
+    width: 100%;
+    height: 15rem;
+;
+  }
  .actions{
   align-items: center;
   justify-content: center;

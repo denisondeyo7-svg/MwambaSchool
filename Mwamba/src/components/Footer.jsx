@@ -1,4 +1,5 @@
 import logo from '../assets/school_crest_enhanced.webp'
+import { Link } from 'react-router-dom';
 function Footer() {
     return (
         <footer>
@@ -20,16 +21,17 @@ function Footer() {
                 </div>
                 <div className="footer-mission">
                     <h2>Explore</h2>
-                    <a href="">About RCEA</a>
-                    <a href="">Team</a>
-                    <a href="">School life</a>
+                    
+                    <Link to="/About">About</Link>
+                    <Link to="/Team">Team</Link>
+                    <Link to="/SchoolLife">Life</Link>
                 </div>
 
                 <div className="footer-mission">
                     <h2>Get in Touch</h2>
-                    <a href="">Admissions</a>
-                    <a href="">Finance</a>
-                    <a href="">News</a>
+                    <Link to="/Admissions">Admissions</Link>
+                    <Link to="/Updates">Updates</Link>
+                    <Link to="/Contact">Contact</Link>
                 </div>
 
                 <div className="footer-mission">

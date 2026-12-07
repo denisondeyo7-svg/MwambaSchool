@@ -39,7 +39,7 @@ function History() {
                 {stats.map((stat)=>(                
                     <div className="history-card"key={stat.no}>
                         <div className="card-icon">
-                            <i class={stat.i}></i>
+                            <i className={stat.i}></i>
                             
                         </div>
 

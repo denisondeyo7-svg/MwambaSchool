@@ -23,9 +23,9 @@ function Indexpage() {
                     <div className="headline">
                         
                         
-                        <h1 className='school-name'>RCEA Mwamba Senior School</h1>
+                        <h1 className='school-name'>Mwamba Senior School</h1>
                         
-                        <h2 className='vision'> Arise  <span className='dams'>&</span> Shine .</h2>
+                        <small className='vision'> Arise  <span className='dams'>&</span> Shine .</small>
                         <div className="actions">
                            
                                 <Link to="/About" id="about_btn">Explore More  <i className="fas fa-arrow-right"></i></Link>
