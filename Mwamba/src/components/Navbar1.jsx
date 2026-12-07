@@ -29,7 +29,7 @@ function Nav() {
                     <Link to="/Team">Team</Link>
                     <Link to="/Gallery">Gallery</Link>
                     <Link to="/Contact">Contact</Link>
-                    <a href="">Portal</a>
+                    <Link to="/Login">Portal</Link>
                 
                 </nav>
 
@@ -51,7 +51,7 @@ function Nav() {
                     <Link to="/Team"onClick={()=>setopen(false)}>Team</Link>
                     <Link to="/Gallery"onClick={()=>setopen(false)}>Gallery</Link>
                     <Link to="/Contact"onClick={()=>setopen(false)}>Contact</Link>
-                    <button id="portal">Portal <i className='fas fa-arrow-right'></i> </button>
+                    <Link to="/Login"id="portal"onClick={()=>setopen(false)}>Portal</Link>
                     <br />
                 </div>
                 )

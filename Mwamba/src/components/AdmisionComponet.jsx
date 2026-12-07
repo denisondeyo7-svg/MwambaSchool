@@ -9,7 +9,7 @@ function AdmisionComponet() {
                     <p>Talk to our admissions team about placement, fees and the application process.</p>
     <br /><br />
                     <div className="adm-actions">
-                        <button id="enquirybtn">Enquire About Admission</button>
+                        <Link to="/Admissions" id="enquirybtn">Enquire About Admission</Link>
                         <Link to="/Contact" id="callbtn">Contact the School</Link>
                     </div>
                 <br />

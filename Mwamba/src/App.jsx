@@ -16,6 +16,9 @@ import './App.css'
 import Updates from './frontend/Updates'
 import Ourteam from './frontend/Ourteam'
 
+import Login from './frontend/Login'
+import Register from './frontend/Register'
+import Resetpassword from './frontend/Resetpassword'
 function App() {
  
   return (
@@ -89,6 +92,29 @@ function Students(){
           <>
             <Ourteam/>
             <Footer/>
+          </>
+        }/>
+
+
+
+        <Route path="/Login" element={
+          <>
+            <Login/>
+           
+          </>
+        }/>
+
+        <Route path="/Register" element={
+          <>
+            <Register/>
+           
+          </>
+        }/>
+
+        <Route path="/Resetpassword" element={
+          <>
+            <Resetpassword/>
+           
           </>
         }/>
 

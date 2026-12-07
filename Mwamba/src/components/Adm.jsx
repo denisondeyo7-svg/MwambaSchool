@@ -1,4 +1,4 @@
-
+import {Link} from 'react-router-dom'
 function AdmComponet() {
     return (
         <div className="admision">
@@ -9,8 +9,8 @@ function AdmComponet() {
                     <p>Explore our learning programme, meet the team, or contact the school office for admissions information.</p>
     <br /><br />
                     <div className="adm-actions">
-                        <button id="enquirybtn">Enquire About Admission</button>
-                        <button id="callbtn">Meet Our Team</button>
+                        <Link to="/Admissions" id="enquirybtn">Enquire About Admission</Link>
+                        <Link to="/Team" id="callbtn">Meet Our Team</Link>
                     </div>
                 <br />
                 </div>
