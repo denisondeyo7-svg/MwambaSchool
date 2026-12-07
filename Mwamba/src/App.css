@@ -170,30 +170,30 @@ nav a:hover{
   display: none;
   position: fixed;
   width: 100%;
-  top: 6.3rem;
+  top: 5rem;
   display: flex;
   flex-direction: column;
   background: #fff;
 }
 
 .menu a{
-  padding: 14px 20px;
-  margin-left: 12px;
+  padding: 10px 16px;
+  margin: 5px;
   color: #333;
   text-decoration: none;
 }
 
 .menu a:hover{
-  width: 87%;
+  width: 90%;
   border-radius: 5px;
-  background: #999;
+  background: #123b66;
   color: #fff;
 }
 
 #portal{
-  border-top: none;
+  border: none;
   padding: 10px;
-  width: 95%;
+  width: 90%;
   display: flex;
   align-self: center;
   align-items: center;
@@ -208,7 +208,7 @@ nav a:hover{
 }
 
 #portal:hover{
-  transform: translateY(-3px);
+  opacity: .8;
 }
 
 .history{
@@ -342,7 +342,7 @@ nav a:hover{
   color: #fff;
   font-family: serif;
   animation: fade 1s ease;
-  width: 90%;
+  
 }
 @keyframes fade {
   from{
