@@ -15,7 +15,7 @@ function Loginform() {
 
                 <div className="input">
                     <input type="email"name="email" id="email"required/>
-                    <label htmlFor="email">Email </label>
+                    <label htmlFor="email">Email address</label>
                 </div>
 
                 <div className="input">

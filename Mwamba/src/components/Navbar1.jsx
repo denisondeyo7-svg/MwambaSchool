@@ -1,7 +1,8 @@
 import logo from '../assets/school_crest_enhanced.webp'
 import { useState } from 'react';
-import {Link }from 'react-router-dom'
+import {Link,NavLink }from 'react-router-dom'
 function Nav() {
+    const [activeLink] = useState(true);
 
     const [isopen,setopen]=useState(false);
     return (
@@ -20,18 +21,45 @@ function Nav() {
                 </div>
                 </Link>
 
-                <nav>
-                    <a href="/">Home</a>
-                    <Link to="/About">About</Link>
-                    <Link to="/SchoolLife">Life</Link>
-                    <Link to="/Admissions">Admission</Link>
-                    <Link to="/Updates">Updates</Link>
-                    <Link to="/Team">Team</Link>
-                    <Link to="/Gallery">Gallery</Link>
-                    <Link to="/Contact">Contact</Link>
-                    <Link to="/Login">Portal</Link>
                 
+                <nav>
+                    <NavLink to="/" end>
+                        {activeLink ? "Home" : ""}
+                    </NavLink>
+
+                    <NavLink to="/About">
+                        {activeLink ? "About" : ""}
+                    </NavLink>
+
+                    <NavLink to="/SchoolLife">
+                        {activeLink ? "Life" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Admissions">
+                        {activeLink ? "Admission" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Updates">
+                        {activeLink ? "Updates" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Team">
+                        {activeLink ? "Team" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Gallery">
+                        {activeLink ? "Gallery" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Contact">
+                        {activeLink ? "Contact" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Login">
+                        Portal
+                    </NavLink>
                 </nav>
+
 
                 <div className="menubtn" onClick={()=>setopen(!isopen)}>
                     <i className={isopen ?'fas fa-x' :'fas fa-bars'}></i>

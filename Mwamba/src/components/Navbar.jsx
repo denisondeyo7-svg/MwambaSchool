@@ -1,7 +1,8 @@
 import logo from '../assets/school_crest_enhanced.webp'
 import { useState } from 'react';
-import {Link }from 'react-router-dom'
-function navbar() {
+import { Link, NavLink } from 'react-router-dom';
+function Nav() {
+    const [activeLink] = useState(true);
 
     const [isopen,setopen]=useState(false);
     return (
@@ -21,15 +22,41 @@ function navbar() {
                 </Link>
 
                 <nav>
-                    <a href="/">Home</a>
-                    <Link to="/About">About</Link>
-                    <Link to="/SchoolLife">Life</Link>
-                    <Link to="/Admissions">Admissions</Link>
-                    <Link to="/Updates">Updates</Link>
-                    <Link to="/Team">Team</Link>
-                    <Link to="/Gallery">Gallery</Link>
-                    <Link to="/Contact">Contact</Link>
-                    <Link to="/Login">Portal</Link>
+                    <NavLink to="/" end>
+                        {activeLink ? "Home" : ""}
+                    </NavLink>
+
+                    <NavLink to="/About">
+                        {activeLink ? "About" : ""}
+                    </NavLink>
+
+                    <NavLink to="/SchoolLife">
+                        {activeLink ? "Life" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Admissions">
+                        {activeLink ? "Admission" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Updates">
+                        {activeLink ? "Updates" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Team">
+                        {activeLink ? "Team" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Gallery">
+                        {activeLink ? "Gallery" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Contact">
+                        {activeLink ? "Contact" : ""}
+                    </NavLink>
+
+                    <NavLink to="/Login">
+                        Portal
+                    </NavLink>
                 
                 </nav>
 
@@ -43,22 +70,22 @@ function navbar() {
 
             {isopen &&(
                 <div className="menu">
-                    <Link to="/"onClick={()=>setopen(false)}>Home</Link>
+                    <a href="/"onClick={()=>setopen(false)}>Home</a>
                     <Link to="/About"onClick={()=>setopen(false)}>About</Link>
                     <Link to="/SchoolLife"onClick={()=>setopen(false)}>Life</Link>
                     <Link to="/Admissions"onClick={()=>setopen(false)}>Admissions</Link>
                     <Link to="/Updates"onClick={()=>setopen(false)}>Updates</Link>
                     <Link to="/Team"onClick={()=>setopen(false)}>Team</Link>
                     <Link to="/Gallery"onClick={()=>setopen(false)}>Gallery</Link>
-                    
                     <Link to="/Contact"onClick={()=>setopen(false)}>Contact</Link>
-                    <Link to="/Login" id="portal"onClick={()=>setopen(false)}>Portal</Link>
+                    <Link to="/Login"id="portal"onClick={()=>setopen(false)}>Portal</Link>
                     <br />
-                </div>)
+                </div>
+                )
             }
             
         </header>
     );
 }
 
-export default navbar;
+export default Nav;
