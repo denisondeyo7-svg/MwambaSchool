@@ -24,8 +24,9 @@ function Nav() {
                     <a href="/">Home</a>
                     <Link to="/About">About</Link>
                     <Link to="/SchoolLife">Life</Link>
-                    <a href="">Admission</a>
-                    <a href="">Updates</a>
+                    <Link to="/Admissions">Admission</Link>
+                    <Link to="/Updates">Updates</Link>
+                    <Link to="/Team">Team</Link>
                     <Link to="/Gallery">Gallery</Link>
                     <Link to="/Contact">Contact</Link>
                     <a href="">Portal</a>
@@ -45,8 +46,9 @@ function Nav() {
                     <a href="/"onClick={()=>setopen(false)}>Home</a>
                     <Link to="/About"onClick={()=>setopen(false)}>About</Link>
                     <Link to="/SchoolLife"onClick={()=>setopen(false)}>Life</Link>
-                    <a href="">Admission</a>
-                    <a href="">Updates</a>
+                    <Link to="/Admissions"onClick={()=>setopen(false)}>Admissions</Link>
+                    <Link to="/Updates"onClick={()=>setopen(false)}>Updates</Link>
+                    <Link to="/Team"onClick={()=>setopen(false)}>Team</Link>
                     <Link to="/Gallery"onClick={()=>setopen(false)}>Gallery</Link>
                     <Link to="/Contact"onClick={()=>setopen(false)}>Contact</Link>
                     <button id="portal">Portal <i className='fas fa-arrow-right'></i> </button>

@@ -11,7 +11,7 @@ function Contactpage() {
             
             <div className="contact-card">
                 <div className="contact-card1">
-                    <h2>Contact details</h2>
+                    <h2>Need a talk ? Find us through the following channels:</h2>
                     <div className="socials">
                         <div className="icon">
                             <i className="fas fa-phone"></i>

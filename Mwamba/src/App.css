@@ -73,6 +73,7 @@ nav{
 }
 
 nav a{
+  text-decoration: none;
   color: #fff;
   font-weight: 550;
   padding: 10px;
@@ -606,6 +607,10 @@ li{
   font-weight: 550;
   font-size: 18px;
 }
+.reasonp small{
+  color: #000 ;
+  font-size: 14px;
+}
 .aboutpage{
   gap: 22px;
 }
@@ -661,7 +666,7 @@ li{
   display: flex;
   flex-direction: column;
   gap: 22px;
-  width: 10rem;
+  width: 18rem;
   flex-grow: 1;
   padding: 15px;
   background: #fff;
@@ -708,7 +713,7 @@ li{
 
 .about-value-content .school-card{
   border-bottom: 5px solid #123b66;
-  min-width: 18rem;
+  min-width: 18rem ;
 }
 
 
@@ -1098,7 +1103,21 @@ li{
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
+
 }
+
+.Admision-container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.Admision-container h1{
+  color: #000;
+}
+
+
+
 footer{
   position: relative;
   top: auto;
@@ -1377,7 +1396,7 @@ footer a{
  }
 }
 
-@media screen and (min-width:768px){
+@media screen and (min-width:900px){
   .menu{
     display: none !important;
   }
@@ -1389,18 +1408,24 @@ footer a{
   .why-cards{
     height: 400px;
   }
-  .menubtn{
-  display: block;
   
-}
-  nav{
-    display: none;
-  }
+  
   .mainfooter{
     grid-template-columns: repeat(2,1fr) !important;
   }
 }
 @media screen and (max-width:900px){
+  .menubtn{
+    display: block !important;
+    
+  }
+  nav{
+    display: none;
+  }
+
+ 
+
+  
   .mainfooter{
     grid-template-columns: repeat(3,1fr) ;
   }

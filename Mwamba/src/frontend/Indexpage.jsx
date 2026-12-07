@@ -2,7 +2,7 @@ import Navbar from '../components/Navbar';
 import heros2 from '../assets/administration.webp'
 import Announcements from '../components/Announcements';
 import AboutComponent from '../components/AboutComponent';
-import Advice from '../components/Advice';
+//import Advice from '../components/Advice';
 import Why from '../components/Why';
 import History from '../components/History';
 import Chat from '../components/Chat';
@@ -37,7 +37,7 @@ function Indexpage() {
                 </div>
                 
                 <History/><br />
-                <Advice/><br />
+                
                 <Announcements/><br/>
                 <Reasons/>
              

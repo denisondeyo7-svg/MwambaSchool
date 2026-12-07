@@ -11,7 +11,10 @@ import Contactpage from './frontend/Contactpage'
 
 import Life from './frontend/Life'
 import Gallery from './frontend/Gallery'
+import Admissions from './frontend/AdmissionPage'
 import './App.css'
+import Updates from './frontend/Updates'
+import Ourteam from './frontend/Ourteam'
 
 function App() {
  
@@ -64,6 +67,27 @@ function Students(){
         <Route path="/Gallery" element={
           <>
             <Gallery/>
+            <Footer/>
+          </>
+        }/>
+
+        <Route path="/Admissions" element={
+          <>
+            <Admissions/>
+            <Footer/>
+          </>
+        }/>
+
+        <Route path="/Updates" element={
+          <>
+            <Updates/>
+            <Footer/>
+          </>
+        }/>
+
+        <Route path="/Team" element={
+          <>
+            <Ourteam/>
             <Footer/>
           </>
         }/>

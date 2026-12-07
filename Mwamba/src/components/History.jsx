@@ -22,7 +22,7 @@ function History() {
                 {contents.map((content)=>(                
                     <div className="history-card"key={content.number}>
                         <div className="card-icon">
-                            <i class={content.i}></i>
+                            <i className={content.i}></i>
                             
                         </div>
 
