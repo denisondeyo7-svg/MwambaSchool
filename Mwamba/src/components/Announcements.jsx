@@ -3,7 +3,7 @@ function Announcements() {
     return (
         <div className="announcements">
             <br />
-            <h2>Announcements <i className="fas fa-bell"></i></h2>
+            
 
             <div className="events">
                 <div className="board">

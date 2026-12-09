@@ -1,5 +1,5 @@
 import Navbar from '../components/Navbar';
-import heros2 from '../assets/administration.webp'
+import heros2 from '../assets/teachers.webp'
 import Announcements from '../components/Announcements';
 import AboutComponent from '../components/AboutComponent';
 //import Advice from '../components/Advice';
@@ -20,6 +20,7 @@ function Indexpage() {
             <br />
                     <img src={heros2} alt="Hero image" />
                     
+                    
                     <div className="headline">
                         
                         
@@ -38,7 +39,7 @@ function Indexpage() {
                 
                 <History/><br />
                 
-                <Announcements/><br/>
+                <Announcements/><br/><br/>
                 <Reasons/>
              
                 <AboutComponent/><br /><br />

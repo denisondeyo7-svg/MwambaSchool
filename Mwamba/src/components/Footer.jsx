@@ -46,7 +46,7 @@ function Footer() {
             </div>
 
             <div className="sub-footer">
-                <small>©2026 Mwamba Sec School</small><br />
+                <small>©2026 Mwamba senior School</small><br />
                 <small>Developed By <a href="https://denovatech.wuaze.com"target="_blank">Denis</a></small>
             </div>
             
