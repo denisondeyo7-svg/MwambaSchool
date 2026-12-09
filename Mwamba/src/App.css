@@ -158,6 +158,7 @@ nav a.active {
 
 
 .menubtn{
+  padding: 10px;
   display: none;
   border:  1px solid #fff;
   border-radius: 4px;
@@ -1244,6 +1245,101 @@ li{
 #loginbtn:hover {
   opacity: 0.8;
 }
+
+
+.Admision-container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admission-wrapper{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.adm-card{
+  padding: 10px;
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+}
+.adm-card h1{
+  line-height: 110%;
+  color: #000;
+}
+
+.adm-card p{
+  color: #000;
+}
+
+.adm-card .btns{
+  position: relative;
+  top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 95%;
+}
+.adm-card #enquirybtn{
+  background-color: #123b66;
+  color: #fff;
+  transition: .3s ease;
+}
+
+.adm-card #enquirybtn:hover{
+  background-color: #fff;
+  color: #123b66;
+  border: 1px solid #123b66;
+}
+
+.adm-card #callbtn{
+  border: 1px solid #123b66;
+  color: #123b66;
+  transition: .3s ease;
+}
+
+.adm-card #callbtn:hover{
+  background-color: #123b66;
+  color: #fff;
+ 
+}
+
+.fees{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fee-card{
+  padding: 10px;
+  width: 100%;
+  color: #333;
+}
+
+.admision-wrapper1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 95%;
+  border-radius: 10px;
+  padding: 10px;
+  background: #123b66;
+}
+
+.adm-content h1{
+  color: #fff;
+  line-height: 110%;
+}
+
+
+
+
 footer{
   position: relative;
   top: auto;
@@ -1538,6 +1634,10 @@ footer a{
 
 
 @media screen and (max-width:768px){
+  .adm-card .btns #enquirybtn,
+  .adm-card .btns a:last-child{
+    flex-grow: 1 ;
+  }
   .login-form {
     flex-direction: column;
   }
@@ -1561,7 +1661,7 @@ footer a{
   
   
   .mainfooter{
-    grid-template-columns: repeat(2,1fr) !important;
+    grid-template-columns: repeat(1,1fr) !important;
   }
 }
 @media screen and (max-width:900px){

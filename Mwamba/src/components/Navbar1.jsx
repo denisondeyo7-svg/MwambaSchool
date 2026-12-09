@@ -1,6 +1,7 @@
 import logo from '../assets/school_crest_enhanced.webp'
 import { useState } from 'react';
 import {Link,NavLink }from 'react-router-dom'
+
 function Nav() {
     const [activeLink] = useState(true);
 
@@ -56,15 +57,13 @@ function Nav() {
                     </NavLink>
 
                     <NavLink to="/Login">
-                        Portal
+                        Portal<i className='fas fa-angle-down'></i>
                     </NavLink>
                 </nav>
 
 
                 <div className="menubtn" onClick={()=>setopen(!isopen)}>
                     <i className={isopen ?'fas fa-x' :'fas fa-bars'}></i>
-
-
                     
                 </div>
             </div>
