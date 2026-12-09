@@ -108,8 +108,6 @@ nav a.active {
   padding: 9px;
   z-index: 1000;
 
-  
-
 }
 
 .chat i{
@@ -122,17 +120,33 @@ nav a.active {
   position: fixed;
   background: #f5f4fa;
   box-shadow: 0 0 5px #999;
-  right: 1.4rem;
+  right: 25px;
   bottom: 5.5rem;
   display: flex;
   width: 13rem;
+  height: 18rem;
   display: flex;
   gap: 12px;
   flex-direction: column;
   align-items: self-start;
-    border-radius: 12px;
+  border-radius: 10px;
 }
 
+#close{
+  padding: 10px;
+  color: #123b66;
+  display: flex;
+  align-self: flex-end;
+  border: 1px solid #123b666b;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+  transition: .3s ease;
+}
+#close:hover{
+  color: #fff;
+  background: #123b66;
+}
 .channel{
   width: 90%;
   background: #123b66;
@@ -1654,7 +1668,10 @@ footer a{
 }
 
 @media screen and (min-width:900px){
- 
+  .history-cards1 .history-card,
+  .history-card{
+    width: 10rem;
+}
   .menu{
     display: none !important;
   }
@@ -1715,3 +1732,5 @@ footer a{
 
   
 }
+
+
