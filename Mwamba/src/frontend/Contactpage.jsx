@@ -24,7 +24,7 @@ function Contactpage() {
                         </div>
 
                         <div className="icon">
-                            <i className="fas fa-phone"></i>
+                            <i className="fas fa-phone-volume"></i>
 
                             <div className="detail">
                                
@@ -52,7 +52,7 @@ function Contactpage() {
                         </div>
 
                         <div className="icon">
-                            <i className="fas fa-message"></i>
+                            <i className="fas fa-comment-sms"></i>
 
                             <div className="detail">
                                 
@@ -61,7 +61,7 @@ function Contactpage() {
                         </div>
 
                         <div className="icon">
-                            <i className="fas fa-map-marker-alt"></i>
+                            <i className="fas fa-location-dot"></i>
 
                             <div className="detail">
                                
@@ -70,7 +70,7 @@ function Contactpage() {
                             </div>
                         </div>
                         <div className="icon">
-                            <i className="fas fa-clock"></i>
+                            <i className="fas fa-alarm-clock"></i>
 
                             <div className="detail">
                                 

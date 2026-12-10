@@ -55,7 +55,7 @@ function Nav() {
                     </NavLink>
 
                     <NavLink to="/Login">
-                        Portal
+                        Portal<i className="fa-solid fa-arrow-right-to-bracket"></i>
                     </NavLink>
                 
                 </nav>

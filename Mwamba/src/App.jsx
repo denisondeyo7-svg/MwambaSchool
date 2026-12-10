@@ -12,13 +12,18 @@ import Contactpage from './frontend/Contactpage'
 import Life from './frontend/Life'
 import Gallery from './frontend/Gallery'
 import Admissions from './frontend/AdmissionPage'
+
 import './App.css'
+
 import Updates from './frontend/Updates'
 import Ourteam from './frontend/Ourteam'
 
 import Login from './frontend/Login'
 import Register from './frontend/Register'
 import Resetpassword from './frontend/Resetpassword'
+
+
+import Admin from './Admin/Admin'
 function App() {
  
   return (
@@ -45,7 +50,8 @@ function Students(){
       <Routes>
         <Route path="/" element={
           <App/>
-          } />
+        } />
+
         <Route path="/About" element={
           <>
             <AboutRCEA/>
@@ -95,8 +101,6 @@ function Students(){
           </>
         }/>
 
-
-
         <Route path="/Login" element={
           <>
             <Login/>
@@ -114,6 +118,13 @@ function Students(){
         <Route path="/Resetpassword" element={
           <>
             <Resetpassword/>
+           
+          </>
+        }/>
+
+        <Route path="/Admin" element={
+          <>
+            <Admin/>
            
           </>
         }/>

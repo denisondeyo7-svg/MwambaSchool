@@ -6,7 +6,7 @@ function Chat() {
     return (
 
     <div className="chat"onClick={()=>setopen(!open)}>
-        <i className={open ?'fas fa-x':'fas fa-message'}></i>
+        <i className={open ?'fas fa-x':'fas fa-comments'}></i>
         
         {open &&(
         <div className="chat-box">

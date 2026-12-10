@@ -6,8 +6,8 @@ function Why() {
 
     const reasons=[
         {number:"1",image:p1,i:"fas fa-flask",title:"Innovation & STEM",more:"Students are involved into participation of different co-curricular activities"},
-        {number:"2",image:p2,i:"fas fa-cross",title:"Religion",more:"We grow in faith ,good character and reverence for God ."},
-        {number:"3",image:p3,i:"fas fa-graduation-cap",title:"Guiding & Counselling",more:"We practise democracy through selection of different student leaders in a peaceful way."}
+        {number:"2",image:p2,i:"fas fa-bible",title:"Religion",more:"We grow in faith ,good character and reverence for God ."},
+        {number:"3",image:p3,i:"fas fa-handshake-angle",title:"Guiding & Counselling",more:"We practise democracy through selection of different student leaders in a peaceful way."}
         
     ];
     return (

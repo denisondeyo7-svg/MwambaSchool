@@ -4,15 +4,15 @@ function History() {
 
     const contents=[
         {number:"1",i:"fas fa-map-marker-alt",title:"Location",p:"Mwamba market ,200 metres off Eldoret - Malaba highway , Kenya"},
-        {number:"2",i:"fas fa-clock",title:"School hours",p:"Monday to Friday: 7:00 AM - 4:30 PM"},
-        {number:"3",i:"fas fa-calendar-alt",title:"Established",p:"2014"},
-        {number:"4",i:"fa-regular fa-heart",title:"Years of Excellence",p:"12"}
+        {number:"2",i:"fas fa-alarm-clock",title:"School hours",p:"Monday to Friday: 7:00 AM - 4:30 PM"},
+        {number:"3",i:"fas fa-calendar-check",title:"Established",p:"2014"},
+        {number:"4",i:"fas fa-trophy",title:"Years of Excellence",p:"12"}
     ]
 
     const stats=[
-        {no:"1",i:"fas fa-graduation-cap",title:"Students",p:"150 +"},
+        {no:"1",i:"fas fa-chalkboard-user",title:"Students",p:"150 +"},
         {no:"2",i:"fas fa-user-tie",title:"Teachers",p:"12 +"},
-        {no:"3",i:"fas fa-layer-group",title:"Classess",p:"12"},
+        {no:"3",i:"fas fa-building-columns",title:"Classess",p:"12"},
         {no:"4",i:"fas fa-hammer",title:"Staff Members",p:"8"}
     ]
     return (

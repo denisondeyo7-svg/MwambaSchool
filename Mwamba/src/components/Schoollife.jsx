@@ -53,7 +53,7 @@ function Schoollife() {
 
         {
             no:"5",
-            i:"fas fa-football",
+            i:"fas fa-volleyball",
             title:"Games and Sports",
             p:"Teamwork, fitness and discipline through sport.",
             
