@@ -9,11 +9,13 @@ function Sidebar({ activePage, setActivePage }) {
     const menuItems = [
         { name: 'Dashboard', icon: 'fa-solid fa-house' },
         { name: 'Students', icon: 'fa-solid fa-users' },
-        { name: 'Teachers', icon: 'fa-solid fa-chalkboard-user' },
+        { name: 'Teachers', icon: 'fa-solid fa-user-tie' },
         { name: 'Classes', icon: 'fa-solid fa-building-columns' },
         { name: 'Subjects', icon: 'fa-solid fa-book' },
         { name: 'Results', icon: 'fa-solid fa-chart-column' },
-        { name: 'Registers', icon: 'fa-solid fa-clipboard-list' },
+        { name: 'Registers', icon: 'fas fa-layer-group' },
+        { name: 'Add Gallery', icon: 'fas fa-camera' },
+        { name: 'Post Updates', icon: 'fas fa-headset' },
         { name: 'Settings', icon: 'fa-solid fa-gear' },
         { name: 'Users', icon: 'fa-solid fa-user-shield' },
     ];

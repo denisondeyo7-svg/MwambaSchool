@@ -48,7 +48,7 @@ function Results() {
 
     return (
         <section className="students-page">
-<br/><br/>
+<br/><br/><br />
             <div className="page-heading">
                 <div>
                     <h2>Examinations & Results</h2>

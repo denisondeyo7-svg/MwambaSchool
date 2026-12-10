@@ -36,6 +36,7 @@ h2{
 }
 
 .sidebar-brand h2 {
+    color: #eee;
     font-size: 18px;
     white-space: nowrap;
 }
