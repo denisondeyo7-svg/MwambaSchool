@@ -11,7 +11,7 @@ function Admcomponent() {
                     <h2 className="den">Admissions at Mwamba Senior School</h2>
                 <div className="adm-card">
                     <h1>Better school for your child</h1>
-                    <p>We welcome enquiries from parents and guardians looking for a supportive learning environment for their children. RCEA Mwamba offers CBC education from Grade 6 to Grade 9. Contact our admissions team to discuss placement, requirements and the next steps.</p>
+                    <p>We welcome enquiries from parents and guardians looking for a supportive learning environment for their children. RCEA Mwamba offers CBC education from Grade 10 to Grade 12. Contact our admissions team to discuss placement, requirements and the next steps.</p>
                     <div className="btns">
                         <a href="tel:+254722438587"id="enquirybtn">Enquire About Admissions</a>
                         <Link to="/Contact"id="callbtn">Contact the school</Link>
