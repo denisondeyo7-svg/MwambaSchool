@@ -24,6 +24,7 @@ import Resetpassword from './frontend/Resetpassword'
 
 
 import Admin from './Admin/Admin'
+import Teachers from './Teachers/Teachers'
 function App() {
  
   return (
@@ -122,12 +123,20 @@ function Students(){
           </>
         }/>
 
+        <Route path="/Teachers" element={
+          <>
+            <Teachers/>
+           
+          </>
+        }/>
+
         <Route path="/Admin" element={
           <>
             <Admin/>
            
           </>
         }/>
+
 
       </Routes>
     </BrowserRouter>

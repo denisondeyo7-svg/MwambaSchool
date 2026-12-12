@@ -28,9 +28,40 @@ function AboutSchool() {
                     <i className="fas fa-map-marker-alt"></i>
                     <h2>Location</h2>
                     <p>RCEA Mwamba Senior School is located at Mwamba Market, approximately 200 metres off the Eldoret–Malaba Highway, Kenya.</p>
+
+                    <br />
+                    
+                </div>
+<h2 className="den">Pathways</h2>
+                <div className="location-card2">
+                                
+                    <div className="sub-card">
+                        <p>1</p>
+                        <small className="path">Science Technology Engineering Mathematics</small>
+                    </div>
+
+                    <div className="sub-card">
+                        <p>2</p>
+                        <small className="path">Social Sciences</small>
+                    </div>
+
+                    <div className="sub-card">
+                        <p>3</p>
+                        <small className="path">Arts</small>
+                    </div>
+
+                    <div className="sub-card">
+                        <p>4</p>
+                        <small className="path">Sport Sciences</small>
+                    </div>
+
+
+                    <br />
+                    
                 </div>
 
 <br />
+<h2 className="den">Future is Here</h2>
                 <div className="cards-container">
                     {contents.map((content)=>(
                         <div className="school-card"key={content.no}>

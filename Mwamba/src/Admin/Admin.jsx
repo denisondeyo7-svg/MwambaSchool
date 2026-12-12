@@ -8,10 +8,12 @@ import Teachers from './pages/Teachers';
 import Classes from './pages/Classes';
 import Subjects from './pages/Subjects';
 import Results from './pages/Results';
+import AddGallery from './pages/AddGallery';
+import PostUpdates from './pages/PostUpdates';
 import Registers from './pages/Registers';
 import Users from './pages/Users';
 
-import Schoolgallery from './pages/Gallery'
+
 function Admin() {
     const [activePage, setActivePage] = useState('Dashboard');
 
@@ -33,7 +35,8 @@ function Admin() {
                 {activePage === 'Subjects' && <Subjects />}
                 {activePage === 'Results' && <Results />}
                 {activePage === 'Registers' && <Registers />}
-                {activePage === 'Schoolgallery' && <Schoolgallery />}
+                {activePage === 'AddGallery' && <AddGallery />}
+                {activePage === 'PostUpdates' && <PostUpdates />}          
                 {activePage === 'Users' && <Users />}
             </main>
         </div>

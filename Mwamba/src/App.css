@@ -694,6 +694,53 @@ li{
   font-size: 33px;
 }
 
+.location-card2{
+ display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  width: 100%;
+  
+}
+.location-card2 p,
+.location-card2 h2{
+  color: #000;
+
+}
+
+.location-card2 i{
+  color: #123b66;
+  font-size: 33px;
+}
+.sub-card{
+  background: #fff;
+  flex-grow: 1;
+  min-width: 20rem;
+  width: 15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  border-bottom:4px solid #123b66;
+  box-shadow: 0 0 5px #999;
+}
+
+.sub-card p{
+  padding: 10px;
+  border-radius: 40px;
+  background: #123b66;
+  color: #fff;
+  width: 15px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.path{
+  color: #123b66;
+  letter-spacing: 1px;
+}
 .cards-container{
   display: flex;
   gap: 12px;
@@ -1230,6 +1277,11 @@ li{
   display: flex;
 }
 
+option{
+  background: #123b66;
+  color: #fff;
+}
+.login-form form #title,
 .login-form form input {
   width: 100%;
   padding: 18px;

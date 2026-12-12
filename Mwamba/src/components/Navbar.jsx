@@ -53,8 +53,11 @@ function Nav() {
                     <NavLink to="/Contact">
                         {activeLink ? "Contact" : ""}
                     </NavLink>
+                    <NavLink to="/Teachers">
+                        {activeLink ? "Teachers" : ""}
+                    </NavLink>
 
-                    <NavLink to="/Login">
+                    <NavLink to="/Admin">
                         Portal<i className="fa-solid fa-arrow-right-to-bracket"></i>
                     </NavLink>
                 
@@ -78,6 +81,7 @@ function Nav() {
                     <Link to="/Team"onClick={()=>setopen(false)}>Team</Link>
                     <Link to="/Gallery"onClick={()=>setopen(false)}>Gallery</Link>
                     <Link to="/Contact"onClick={()=>setopen(false)}>Contact</Link>
+                    <Link to="/Teachers"onClick={()=>setopen(false)}>Teachers</Link>
                     <Link to="/Login"id="portal"onClick={()=>setopen(false)}>Portal</Link>
                     <br />
                 </div>

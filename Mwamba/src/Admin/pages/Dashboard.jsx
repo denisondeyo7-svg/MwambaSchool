@@ -21,6 +21,12 @@ function Dashboard() {
             title: 'Total Subjects',
             value: '0',
             icon: 'fa-solid fa-book'
+        },
+
+        {
+            title: 'Messages',
+            value: '0',
+            icon: 'fa-solid fa-comments'
         }
     ];
 
@@ -44,7 +50,7 @@ function Dashboard() {
                         </div>
 
                         <div>
-                            <p>{stat.title}</p>
+                            <p className="stat-title">{stat.title}</p>
                             <h2>{stat.value}</h2>
                         </div>
 

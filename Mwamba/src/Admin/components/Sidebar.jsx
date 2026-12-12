@@ -1,6 +1,6 @@
 
 import { useState } from 'react';
-import '../components/Sidebar.css';
+import '../components/Admin.css';
 
 function Sidebar({ activePage, setActivePage }) {
 
@@ -14,8 +14,8 @@ function Sidebar({ activePage, setActivePage }) {
         { name: 'Subjects', icon: 'fa-solid fa-book' },
         { name: 'Results', icon: 'fa-solid fa-chart-column' },
         { name: 'Registers', icon: 'fas fa-layer-group' },
-        { name: 'Add Gallery', icon: 'fas fa-camera' },
-        { name: 'Post Updates', icon: 'fas fa-headset' },
+        { name: 'AddGallery', icon: 'fas fa-camera' },
+        { name: 'PostUpdates', icon: 'fas fa-headset' },
         { name: 'Settings', icon: 'fa-solid fa-gear' },
         { name: 'Users', icon: 'fa-solid fa-user-shield' },
     ];
