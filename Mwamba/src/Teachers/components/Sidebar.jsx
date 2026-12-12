@@ -8,9 +8,11 @@ function Sidebar({ activePage, setActivePage }) {
 
     const menuItems = [
         { name: 'Dashboard', icon: 'fa-solid fa-house' },
-        { name: 'Results', icon: 'fa-solid fa-chart-column' },
+        //{ name: 'Results', icon: 'fa-solid fa-chart-column' },
+        { name: 'Attendance', icon: 'fas fa-right-to-bracket' },
         { name: 'Registers', icon: 'fas fa-layer-group' },
         { name: 'Updates', icon: 'fas fa-headset' },
+        { name: 'Students', icon: 'fas fa-graduation-cap' },
         
         
     ];

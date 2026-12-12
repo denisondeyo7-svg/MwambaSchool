@@ -14,6 +14,7 @@ function Students() {
         gender: '',
         dob: '',
         grade: 'Grade 10',
+        path: 'STEM',
         guardian: '',
         phone: ''
     });
@@ -40,8 +41,8 @@ function Students() {
             firstname: '',
             lastname: '',
             gender: '',
-            dob: '',
             grade: 'Grade 10',
+            path: 'STEM',
             guardian: '',
             phone: ''
         });
@@ -123,13 +124,7 @@ function Students() {
                             <option value="Female">Female</option>
                         </select>
 
-                        <input
-                            type="date"
-                            name="dob"
-                            value={form.dob}
-                            onChange={handleChange}
-                            required
-                        />
+                        
 
                         <select
                             name="grade"
@@ -139,6 +134,16 @@ function Students() {
                             <option>Grade 10</option>
                             <option>Grade 11</option>
                             <option>Grade 12</option>
+                        </select>
+
+                        <select
+                            name="path"
+                            value={form.path}
+                            onChange={handleChange}
+                        >
+                            <option>STEM</option>
+                            <option>Social Science</option>
+                            
                         </select>
 
                         <input

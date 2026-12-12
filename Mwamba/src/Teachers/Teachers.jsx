@@ -3,8 +3,10 @@ import { useState } from 'react';
 import Sidebar from './components/Sidebar';
 import Topbar from './components/Topbar';
 import Dashboard from './pages/Dashboard';
-import Results from './pages/Results';
+//import Results from './pages/Results';
 import Registers from './pages/Registers';
+import Attendance from './pages/Attendance';
+import Students from './pages/Students'
 
 
 function TeachersDashboard() {
@@ -22,8 +24,9 @@ function TeachersDashboard() {
 
 
                 {activePage === 'Dashboard' && <Dashboard />}
-                {activePage === 'Results' && <Results />}
+                {activePage === 'Attendance' && <Attendance />}
                 {activePage === 'Registers' && <Registers />}
+                {activePage === 'Students' && <Students />}
                 
             </main>
         </div>

@@ -10,7 +10,8 @@ function Classes() {
     const [form, setForm] = useState({
         grade: 'Grade 10',
         stream: '',
-        classTeacher: ''
+        classTeacher: '',
+        staffnumber: ''
     });
 
     function handleChange(e) {
@@ -31,16 +32,17 @@ function Classes() {
         setForm({
             grade: 'Grade 10',
             stream: '',
-            classTeacher: ''
+            classTeacher: '',
+            staffnumber: ''
         });
 
         setShowForm(false);
     }
 
     const filteredClasses = classes.filter(item =>
-        `${item.grade} ${item.stream} ${item.classTeacher}`
-            .toLowerCase()
-            .includes(search.toLowerCase())
+    `${item.grade} ${item.stream} ${item.classTeacher} ${item.staffnumber}`
+        .toLowerCase()
+        .includes(search.toLowerCase())
     );
 
     return (
@@ -93,6 +95,14 @@ function Classes() {
                             onChange={handleChange}
                         />
 
+                        <input
+                            name="staffnumber"
+                            placeholder="Staff No"
+                            value={form.staffnumber}
+                            onChange={handleChange}
+                            required
+                        />
+
                     </div>
 
                     <button type="submit" className="primary-btn">
@@ -120,27 +130,27 @@ function Classes() {
                             <th>Grade</th>
                             <th>Stream</th>
                             <th>Class Teacher</th>
+                            <th>Staff No.</th>
                         </tr>
                     </thead>
 
                     <tbody>
-
                         {filteredClasses.map(item => (
                             <tr key={item.id}>
                                 <td>{item.grade}</td>
                                 <td>{item.stream}</td>
                                 <td>{item.classTeacher || 'Not Assigned'}</td>
+                                <td>{item.staffnumber || '-'}</td>
                             </tr>
                         ))}
 
                         {filteredClasses.length === 0 && (
                             <tr>
-                                <td colSpan="3" className="empty-students">
+                                <td colSpan="4" className="empty-students">
                                     No classes created yet.
                                 </td>
                             </tr>
                         )}
-
                     </tbody>
 
                 </table>

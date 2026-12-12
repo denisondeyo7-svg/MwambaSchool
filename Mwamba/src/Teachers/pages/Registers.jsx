@@ -12,7 +12,7 @@ function Registers() {
         stream: '',
         student: '',
         status: 'Present',
-        remarks: ''
+        
     });
 
     function handleChange(e) {
@@ -36,7 +36,7 @@ function Registers() {
             stream: '',
             student: '',
             status: 'Present',
-            remarks: ''
+            
         });
 
         setShowForm(false);
@@ -44,7 +44,9 @@ function Registers() {
 
     return (
         <section className="students-page">
-<br /><br /><br />
+
+            <br /><br /><br />
+
             <div className="page-heading">
                 <div>
                     <h2>School Registers</h2>
@@ -56,14 +58,14 @@ function Registers() {
                     onClick={() => setShowForm(!showForm)}
                 >
                     <i className="fa-solid fa-plus"></i>
-                    Record Attendance
+                    {showForm ? 'Close Form' : 'Record Attendance'}
                 </button>
             </div>
 
             {showForm && (
                 <form className="student-form" onSubmit={saveRecord}>
 
-                    <h3>Record Student Attendance</h3>
+                    <h3>Mark Student Attendance</h3>
 
                     <div className="student-form-grid">
 
@@ -80,20 +82,24 @@ function Registers() {
                             value={form.grade}
                             onChange={handleChange}
                         >
-                            <option>Grade 10</option>
-                            <option>Grade 11</option>
-                            <option>Grade 12</option>
+                            <option value="Grade 10">Grade 10</option>
+                            <option value="Grade 11">Grade 11</option>
+                            <option value="Grade 12">Grade 12</option>
                         </select>
 
-                        <input
+                        <select
                             name="stream"
-                            placeholder="Class / Stream"
                             value={form.stream}
                             onChange={handleChange}
                             required
-                        />
+                        >
+                            <option value="">Select Stream</option>
+                            <option value="West">West</option>
+                            <option value="East">East</option>
+                        </select>
 
                         <input
+                            type="text"
                             name="student"
                             placeholder="Student Admission Number"
                             value={form.student}
@@ -105,19 +111,16 @@ function Registers() {
                             name="status"
                             value={form.status}
                             onChange={handleChange}
+                            required
                         >
-                            <option>Present</option>
-                            <option>Absent</option>
-                            <option>Late</option>
-                            <option>Excused</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                            <option value="Absent with Apology">
+                                Absent with Apology
+                            </option>
                         </select>
 
-                        <input
-                            name="remarks"
-                            placeholder="Remarks (Optional)"
-                            value={form.remarks}
-                            onChange={handleChange}
-                        />
+                        
 
                     </div>
 
@@ -139,7 +142,7 @@ function Registers() {
                             <th>Stream</th>
                             <th>Admission No.</th>
                             <th>Status</th>
-                            <th>Remarks</th>
+                            <th>Time</th>
                         </tr>
                     </thead>
 
@@ -152,7 +155,7 @@ function Registers() {
                                 <td>{record.stream}</td>
                                 <td>{record.student}</td>
                                 <td>{record.status}</td>
-                                <td>{record.remarks || '-'}</td>
+                               
                             </tr>
                         ))}
 
